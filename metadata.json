@@ -1,0 +1,10 @@
+{
+  "name": "Remix v1 cyber strike",
+  "description": "Senior graphics \u0026 game optimization architecture, mathematical model, and interactive 60+ FPS pseudo-3D rendering engine for low-end mobile hardware.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
